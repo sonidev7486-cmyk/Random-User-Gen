@@ -1,0 +1,15 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+
+}
+.user-card{
+    border: 1px solid #434;
+    padding: 20px;
+    display: inline-block;
+    margin: 20px;
+}
+img{
+    border-radius: 50%;
+}
+
